@@ -1,0 +1,11 @@
+{
+  "name": "fractality-web-0.4.0-repro",
+  "private": true,
+  "version": "0.0.0",
+  "scripts": {
+    "start": "fractality start"
+  },
+  "devDependencies": {
+    "@fractality/fractality": "1.7.0"
+  }
+}
