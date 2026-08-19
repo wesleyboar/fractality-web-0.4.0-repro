@@ -1,6 +1,8 @@
 # fractality-web@0.4.0 repro
 
-Minimal setup showing a docs page crash after upgrading to `@fractality/fractality@1.7.0`.
+Minimal setup showing a docs page crash after upgrading to `@fractality/fractality@1.7.0` i.e.
+
+- https://github.com/sitepark/fractality/issues/492
 
 ## Run
 
@@ -22,5 +24,3 @@ See the [`pre-1.7.0-fractality-1.6.3`](https://github.com/wesleyboar/fractality-
 - `fractality.config.js` / `fractality.theme.js` — bare-minimum config, mandelbrot theme, no components
 - `docs/01-index.md` — root doc page
 - `docs/getting-started.md` — a second, nested doc page; its nav link is what triggers the crash
-
-See [sitepark/fractality#492](https://github.com/sitepark/fractality/issues/492) for the trace and code pointers.
