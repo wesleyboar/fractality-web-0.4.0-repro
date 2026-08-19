@@ -23,4 +23,4 @@ See the [`pre-1.7.0-fractality-1.6.3`](https://github.com/wesleyboar/fractality-
 - `docs/01-index.md` — root doc page
 - `docs/getting-started.md` — a second, nested doc page; its nav link is what triggers the crash
 
-See https://github.com/sitepark/fractality/issues (linked issue TBD) for the trace and code pointers.
+See [sitepark/fractality#492](https://github.com/sitepark/fractality/issues/492) for the trace and code pointers.
