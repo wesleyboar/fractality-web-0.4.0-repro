@@ -6,6 +6,7 @@
     "start": "fractality start"
   },
   "devDependencies": {
-    "@fractality/fractality": "1.7.0"
+    "@fractality/fractality": "1.6.3",
+    "@fractality/mandelbrot": "1.12.3"
   }
 }

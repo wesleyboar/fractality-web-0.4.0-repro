@@ -2,6 +2,8 @@
 
 Minimal setup showing a docs page crash after upgrading to `@fractality/fractality@1.7.0`.
 
+This branch pins the same setup to `@fractality/fractality@1.6.3` (the release before 1.7.0) as a working baseline for comparison — `main` has the crashing 1.7.0 version.
+
 ## Run
 
 ```sh
@@ -9,11 +11,7 @@ npm install
 npm start
 ```
 
-Open http://localhost:3000/ — it 500s with:
-
-```
-TypeError: Expected "path" to be a non-empty array
-```
+Open http://localhost:3000/ and http://localhost:3000/docs/getting-started — both return 200 on this branch.
 
 ## What's here
 
